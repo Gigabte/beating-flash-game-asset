@@ -1,0 +1,5 @@
+A  Visit MyAngel.net
+--- RECORDSEPARATOR ---
+Q  Quit
+--- RECORDSEPARATOR ---
+S  Credits

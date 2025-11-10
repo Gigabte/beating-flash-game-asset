@@ -1,0 +1,5 @@
+B  Karate Chop
+--- RECORDSEPARATOR ---
+N  Right Hook
+--- RECORDSEPARATOR ---
+M  Uppercut

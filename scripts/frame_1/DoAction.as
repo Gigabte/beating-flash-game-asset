@@ -1,0 +1,2 @@
+stopAllSounds();
+fscommand("showmenu","false");
